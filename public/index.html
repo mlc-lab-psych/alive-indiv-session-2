@@ -68,7 +68,7 @@
             }
 
             let subject_id = "alive_images_" + Math.floor(Math.random() * 1000000);
-            let sona_id = getParamFromURL('SURVEY_CODE') || subject_id;
+            let sona_id = getParamFromURL('id') || subject_id;
 
             // Record subject info in the jsPsych data
             jsPsych.data.addProperties({
@@ -191,7 +191,7 @@
 
             timeline.push(test_procedure);
 
-            const qualtricsURL = `https://rit.az1.qualtrics.com/jfe/form/SV_eVEiSqD8ltzytGm?SONA_ID=${sona_id}`;
+            const qualtricsURL = `https://rit.az1.qualtrics.com/jfe/form/SV_eVEiSqD8ltzytGm?id=${sona_id}`;
 
             const comment_block = {
                 type: jsPsychSurvey,
